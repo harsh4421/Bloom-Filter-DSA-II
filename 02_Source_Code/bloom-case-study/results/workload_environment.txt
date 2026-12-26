@@ -1,0 +1,6 @@
+date: 2026-12-26T08:33:11
+python: CPython 3.13.18
+platform: Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39
+machine: x86_64
+repeats: 1 warm-up + 5 timed, median
+seed: 42

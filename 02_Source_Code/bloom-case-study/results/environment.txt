@@ -1,0 +1,11 @@
+Run date: 2026-12-11T10:02:27
+Python: CPython 3.14.10
+OS: macOS-27.0.1-arm64-arm-64bit-Mach-O
+Machine: arm64
+Processor: arm
+Logical CPUs: 10
+Timer: time.perf_counter
+Repeats per size: 5 (median reported)
+Random seed: 42
+Target FPR: 0.01
+Queries per size: 10000 present + 10000 absent

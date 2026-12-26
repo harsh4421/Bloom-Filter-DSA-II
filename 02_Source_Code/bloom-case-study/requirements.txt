@@ -1,0 +1,3 @@
+matplotlib
+pandas
+pytest  # optional: tests also run without it
