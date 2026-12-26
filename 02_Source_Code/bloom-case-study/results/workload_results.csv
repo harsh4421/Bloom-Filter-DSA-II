@@ -1,4 +1,0 @@
-workload,keys,queries,absent_share,bloom_bytes,set_bytes,bloom_query_total_s,set_query_total_s,bloom_positives,true_positives,false_positives,note
-W1 screening stream,10000,100000,0.9,12087,804504,0.14567174799999805,0.00674794700000092,10912,10000,912,store lookups avoided = queries - bloom_positives
-"W2 small, all-present, needs delete",100,100000,0.0,225,11208,0.1774758399999996,0.0035757229999973106,100000,100000,0,"after deleting 50 keys: set reports 0/50 present, Bloom filter still reports 50/50"
-W3 stress: 3x overfill,3000,10000,1.0,1304,215288,0.01623701500000152,0.00031447899999648143,4279,0,4279,design n = 1000; false negatives = 0; theoretical FPR = 0.4360
